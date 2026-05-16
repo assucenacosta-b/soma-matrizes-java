@@ -26,7 +26,7 @@
 - JOptionPane
 - Programação Orientada a Objetos (POO)
 
-##Estrutura
+## Estrutura
 > src   
 └── matrizes     
 ├── app   
@@ -34,7 +34,7 @@
 │   
 └── service     
 └── MatrizService.java   
- 
-##Autor
+
+## Autor
 
 Assucena Costa B. dos Reis
