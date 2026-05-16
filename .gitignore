@@ -1,0 +1,6 @@
+*.class 
+Thumbs.db
+.metadata 
+.DS_Store
+.idea/
+.vscode/
